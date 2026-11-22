@@ -203,9 +203,8 @@ git tag
 [CMake]: https://cmake.org/
 [Git]: https://git-scm.com
 [GNU Guix]: https://guix.gnu.org/
-[ITK Python packages]: https://itkpythonpackage.readthedocs.io/en/latest/Quick_start_guide.html
+[ITK Python packages]: learn/python_quick_start.md
 [ITK's GitHub Releases page]: https://github.com/InsightSoftwareConsortium/ITK/releases
-[ITKPythonPackage]: https://itkpythonpackage.readthedocs.io/en/latest/index.html
 [ITK Software Guide]: https://github.com/InsightSoftwareConsortium/ITKSoftwareGuide/releases
 [PyPI]: https://pypi.org/search/?q=itk
 [vcpkg]: https://github.com/microsoft/vcpkg

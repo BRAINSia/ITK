@@ -489,6 +489,7 @@ dashboard.md
 updating_third_party.md
 Migration records <https://github.com/InsightSoftwareConsortium/ITK/blob/main/Documentation/AI/migration-records.md>
 python_packaging.md
+python_module_packaging.md
 ../README.md
 ```
 
