@@ -103,6 +103,26 @@ itk_mesh = itk.mesh_from_dict(mesh_dict)
 itk.meshwrite(itk_mesh, output_mesh_filename)
 ```
 
+ITK's `itk.PointSet` class also works seamlessly with NumPy:
+
+```python
+# Create a point set from an (N, 3) NumPy array of point coordinates
+points = np.random.default_rng(0).random((100, 3), dtype=np.float32)
+itk_pointset = itk.PointSet[itk.F, 3].New()
+itk_pointset.SetPoints(itk.vector_container_from_array(points.flatten()))
+
+# Convert to standard Python data types + NumPy arrays for points, point data
+# The points are a flat array: x0, y0, z0, x1, y1, z1, ...
+pointset_dict = itk.dict_from_pointset(itk_pointset)
+
+
+# Do interesting things...
+
+
+# Convert back to itk point set data structure
+itk_pointset = itk.pointset_from_dict(pointset_dict)
+```
+
 ITK's `itk.Transform` class also works seamlessly with NumPy:
 
 ```python
